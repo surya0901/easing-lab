@@ -1,5 +1,7 @@
 # Easing lab
 
+**[Live demo](https://surya0901.github.io/easing-lab/)**
+
 Sixteen easing functions written out by hand and raced against each other in Phaser 3. Every ball starts and finishes at the same moment. Only the shape of time between differs.
 
 ![Sixteen balls part way along their tracks, each with its curve drawn beside it](docs/lab.png)
