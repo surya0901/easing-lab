@@ -1,0 +1,19 @@
+{
+  "name": "easing-lab",
+  "version": "1.0.0",
+  "description": "Easing functions written out and compared side by side in Phaser 3",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
